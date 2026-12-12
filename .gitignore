@@ -1,0 +1,20 @@
+# Frontend
+alltrack/node_modules/
+alltrack/dist/
+alltrack/*.local
+
+# Backend
+alltrack-backend/.venv/
+alltrack-backend/.env
+__pycache__/
+*.pyc
+
+# Editors / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.log
+
+# Backend local vault working copy
+alltrack-backend/data/
